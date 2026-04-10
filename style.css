@@ -1,0 +1,50 @@
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text_color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+#app-container {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+#app-container.loaded {
+    opacity: 1;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+}
+
+#headline {
+    font-size: 5rem;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+#dog-image {
+    max-width: 80%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}

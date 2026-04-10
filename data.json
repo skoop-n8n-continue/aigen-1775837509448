@@ -1,0 +1,39 @@
+{
+  "app_id": "aigen-1775837509448",
+  "document_version": 1,
+  "sections": {
+    "app_settings": {
+      "primary_color": {
+        "type": "color",
+        "label": "Primary Color",
+        "value": "#00b7af"
+      },
+      "background_color": {
+        "type": "color",
+        "label": "Background Color",
+        "value": "#ffffff"
+      },
+      "text_color": {
+        "type": "color",
+        "label": "Text Color",
+        "value": "#10181f"
+      }
+    },
+    "content": {
+      "headline": {
+        "type": "text",
+        "label": "Headline",
+        "value": "Hello World!"
+      },
+      "dog_image": {
+        "type": "file",
+        "label": "Dog Image",
+        "value": "assets/dog_image-1775837597767.png",
+        "meta": {
+          "accepted_formats": ["png", "jpg", "jpeg"],
+          "path": "assets/"
+        }
+      }
+    }
+  }
+}
